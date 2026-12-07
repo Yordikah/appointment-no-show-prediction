@@ -1,0 +1,62 @@
+{
+  "data": {
+    "appointments_after_cleaning": 110516,
+    "patients": 62296,
+    "overall_no_show_rate": 0.202,
+    "train_appointments": 84067,
+    "test_appointments": 26449,
+    "test_period_starts": "2016-06-01"
+  },
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.674,
+      "pr_auc": 0.299,
+      "brier": 0.241,
+      "no_shows_caught_calling_top_20pct": 0.344
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.729,
+      "pr_auc": 0.338,
+      "brier": 0.1364,
+      "no_shows_caught_calling_top_20pct": 0.374
+    }
+  },
+  "subgroups_gradient_boosting": [
+    {
+      "group": "age_group=0-17",
+      "appointments": 6498,
+      "no_show_rate": 0.201,
+      "roc_auc": 0.73
+    },
+    {
+      "group": "age_group=18-39",
+      "appointments": 7375,
+      "no_show_rate": 0.216,
+      "roc_auc": 0.732
+    },
+    {
+      "group": "age_group=40-64",
+      "appointments": 8952,
+      "no_show_rate": 0.162,
+      "roc_auc": 0.704
+    },
+    {
+      "group": "age_group=65+",
+      "appointments": 3624,
+      "no_show_rate": 0.146,
+      "roc_auc": 0.664
+    },
+    {
+      "group": "gender=F",
+      "appointments": 17314,
+      "no_show_rate": 0.183,
+      "roc_auc": 0.726
+    },
+    {
+      "group": "gender=M",
+      "appointments": 9135,
+      "no_show_rate": 0.188,
+      "roc_auc": 0.735
+    }
+  ]
+}
